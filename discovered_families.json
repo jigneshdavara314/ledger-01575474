@@ -1,16 +1,16 @@
 {
   "candidates": [
     {
-      "pattern": "will the #-year",
-      "keyword": "will the -year",
-      "occurrences": 26,
-      "family": "auto_will_the_year"
+      "pattern": "will the lowest",
+      "keyword": "will the lowest",
+      "occurrences": 10,
+      "family": "auto_will_the_lowest"
     },
     {
-      "pattern": "m## tallahassee, fl",
-      "keyword": "m tallahassee, fl",
+      "pattern": "will total votes",
+      "keyword": "will total votes",
       "occurrences": 8,
-      "family": "auto_m_tallahassee_fl"
+      "family": "auto_will_total_votes"
     }
   ]
 }
