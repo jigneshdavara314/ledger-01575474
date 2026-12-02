@@ -1,16 +1,10 @@
 {
   "candidates": [
     {
-      "pattern": "will the lowest",
-      "keyword": "will the lowest",
-      "occurrences": 10,
-      "family": "auto_will_the_lowest"
-    },
-    {
-      "pattern": "will total votes",
-      "keyword": "will total votes",
-      "occurrences": 8,
-      "family": "auto_will_total_votes"
+      "pattern": "will the ornn",
+      "keyword": "will the ornn",
+      "occurrences": 36,
+      "family": "auto_will_the_ornn"
     }
   ]
 }
