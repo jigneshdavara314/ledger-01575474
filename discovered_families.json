@@ -1,10 +1,16 @@
 {
   "candidates": [
     {
-      "pattern": "will trump speak",
-      "keyword": "will trump speak",
-      "occurrences": 15,
-      "family": "auto_will_trump_speak"
+      "pattern": "will the us",
+      "keyword": "will the us",
+      "occurrences": 12,
+      "family": "auto_will_the_us"
+    },
+    {
+      "pattern": "will the november",
+      "keyword": "will the november",
+      "occurrences": 9,
+      "family": "auto_will_the_november"
     }
   ]
 }
