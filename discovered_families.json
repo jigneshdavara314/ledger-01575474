@@ -1,16 +1,34 @@
 {
   "candidates": [
     {
-      "pattern": "will the us",
-      "keyword": "will the us",
-      "occurrences": 12,
-      "family": "auto_will_the_us"
+      "pattern": "will us dollar",
+      "keyword": "will us dollar",
+      "occurrences": 17,
+      "family": "auto_will_us_dollar"
     },
     {
-      "pattern": "will the november",
-      "keyword": "will the november",
-      "occurrences": 9,
-      "family": "auto_will_the_november"
+      "pattern": "will silver (xagusd)",
+      "keyword": "will silver (xagusd)",
+      "occurrences": 15,
+      "family": "auto_will_silver_xagusd"
+    },
+    {
+      "pattern": "will gold (xauusd)",
+      "keyword": "will gold (xauusd)",
+      "occurrences": 15,
+      "family": "auto_will_gold_xauusd"
+    },
+    {
+      "pattern": "will zekken play",
+      "keyword": "will zekken play",
+      "occurrences": 12,
+      "family": "auto_will_zekken_play"
+    },
+    {
+      "pattern": "will trump's approval",
+      "keyword": "will trump's approval",
+      "occurrences": 8,
+      "family": "auto_will_trump_s_approval"
     }
   ]
 }
