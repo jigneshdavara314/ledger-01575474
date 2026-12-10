@@ -1,16 +1,3 @@
 {
-  "candidates": [
-    {
-      "pattern": "m## sharm elsheikh",
-      "keyword": "m sharm elsheikh",
-      "occurrences": 11,
-      "family": "auto_m_sharm_elsheikh"
-    },
-    {
-      "pattern": "will there be",
-      "keyword": "will there be",
-      "occurrences": 10,
-      "family": "auto_will_there_be"
-    }
-  ]
+  "candidates": []
 }
