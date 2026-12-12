@@ -1,3 +1,34 @@
 {
-  "candidates": []
+  "candidates": [
+    {
+      "pattern": "will natural gas",
+      "keyword": "will natural gas",
+      "occurrences": 13,
+      "family": "auto_will_natural_gas"
+    },
+    {
+      "pattern": "will jolly vs.",
+      "keyword": "will jolly vs.",
+      "occurrences": 10,
+      "family": "auto_will_jolly_vs"
+    },
+    {
+      "pattern": "will wilder vs.",
+      "keyword": "will wilder vs.",
+      "occurrences": 10,
+      "family": "auto_will_wilder_vs"
+    },
+    {
+      "pattern": "will fury vs.",
+      "keyword": "will fury vs.",
+      "occurrences": 8,
+      "family": "auto_will_fury_vs"
+    },
+    {
+      "pattern": "will vanhouter vs.",
+      "keyword": "will vanhouter vs.",
+      "occurrences": 8,
+      "family": "auto_will_vanhouter_vs"
+    }
+  ]
 }
