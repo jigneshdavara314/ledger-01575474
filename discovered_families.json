@@ -1,3 +1,16 @@
 {
-  "candidates": []
+  "candidates": [
+    {
+      "pattern": "will any ai",
+      "keyword": "will any ai",
+      "occurrences": 13,
+      "family": "auto_will_any_ai"
+    },
+    {
+      "pattern": "modus super series",
+      "keyword": "modus super series",
+      "occurrences": 9,
+      "family": "auto_modus_super_series"
+    }
+  ]
 }
