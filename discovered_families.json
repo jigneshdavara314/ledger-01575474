@@ -1,28 +1,142 @@
 {
   "candidates": [
     {
-      "pattern": "will it rain",
-      "keyword": "will it rain",
+      "pattern": "will spacex (spcx)",
+      "keyword": "will spacex (spcx)",
+      "occurrences": 32,
+      "family": "auto_will_spacex_spcx"
+    },
+    {
+      "pattern": "will nvidia (nvda)",
+      "keyword": "will nvidia (nvda)",
+      "occurrences": 28,
+      "family": "auto_will_nvidia_nvda"
+    },
+    {
+      "pattern": "will google (googl)",
+      "keyword": "will google (googl)",
+      "occurrences": 22,
+      "family": "auto_will_google_googl"
+    },
+    {
+      "pattern": "will meta (meta)",
+      "keyword": "will meta (meta)",
+      "occurrences": 15,
+      "family": "auto_will_meta_meta"
+    },
+    {
+      "pattern": "will netflix, inc.",
+      "keyword": "will netflix, inc.",
+      "occurrences": 13,
+      "family": "auto_will_netflix_inc"
+    },
+    {
+      "pattern": "will microstrategy (mstr)",
+      "keyword": "will microstrategy (mstr)",
+      "occurrences": 12,
+      "family": "auto_will_microstrategy_mstr"
+    },
+    {
+      "pattern": "will apple (aapl)",
+      "keyword": "will apple (aapl)",
+      "occurrences": 12,
+      "family": "auto_will_apple_aapl"
+    },
+    {
+      "pattern": "will opendoor (open)",
+      "keyword": "will opendoor (open)",
       "occurrences": 11,
-      "family": "auto_will_it_rain"
+      "family": "auto_will_opendoor_open"
     },
     {
-      "pattern": "modus super series",
-      "keyword": "modus super series",
+      "pattern": "will amazon (amzn)",
+      "keyword": "will amazon (amzn)",
       "occurrences": 11,
-      "family": "auto_modus_super_series"
+      "family": "auto_will_amazon_amzn"
     },
     {
-      "pattern": "will mrbeast's next",
-      "keyword": "will mrbeast's next",
-      "occurrences": 8,
-      "family": "auto_will_mrbeast_s_next"
+      "pattern": "will palantir (pltr)",
+      "keyword": "will palantir (pltr)",
+      "occurrences": 11,
+      "family": "auto_will_palantir_pltr"
     },
     {
-      "pattern": "w## mogi das cruzes",
-      "keyword": "w mogi das cruzes",
+      "pattern": "will tesla (tsla)",
+      "keyword": "will tesla (tsla)",
+      "occurrences": 11,
+      "family": "auto_will_tesla_tsla"
+    },
+    {
+      "pattern": "will opendoor technologies",
+      "keyword": "will opendoor technologies",
+      "occurrences": 10,
+      "family": "auto_will_opendoor_technologi"
+    },
+    {
+      "pattern": "will micron technology,",
+      "keyword": "will micron technology,",
+      "occurrences": 10,
+      "family": "auto_will_micron_technology"
+    },
+    {
+      "pattern": "will airbnb, inc.",
+      "keyword": "will airbnb, inc.",
+      "occurrences": 10,
+      "family": "auto_will_airbnb_inc"
+    },
+    {
+      "pattern": "will coinbase global,",
+      "keyword": "will coinbase global,",
+      "occurrences": 10,
+      "family": "auto_will_coinbase_global"
+    },
+    {
+      "pattern": "will meta platforms,",
+      "keyword": "will meta platforms,",
+      "occurrences": 10,
+      "family": "auto_will_meta_platforms"
+    },
+    {
+      "pattern": "will robinhood markets,",
+      "keyword": "will robinhood markets,",
+      "occurrences": 10,
+      "family": "auto_will_robinhood_markets"
+    },
+    {
+      "pattern": "will south korea",
+      "keyword": "will south korea",
+      "occurrences": 10,
+      "family": "auto_will_south_korea"
+    },
+    {
+      "pattern": "will rocket lab",
+      "keyword": "will rocket lab",
+      "occurrences": 9,
+      "family": "auto_will_rocket_lab"
+    },
+    {
+      "pattern": "will tesla, inc.",
+      "keyword": "will tesla, inc.",
+      "occurrences": 9,
+      "family": "auto_will_tesla_inc"
+    },
+    {
+      "pattern": "will sk hynix",
+      "keyword": "will sk hynix",
       "occurrences": 8,
-      "family": "auto_w_mogi_das_cruzes"
+      "family": "auto_will_sk_hynix"
+    },
+    {
+      "pattern": "will microsoft corporation",
+      "keyword": "will microsoft corporation",
+      "occurrences": 8,
+      "family": "auto_will_microsoft_corporati"
+    },
+    {
+      "pattern": "will micron (mu)",
+      "keyword": "will micron (mu)",
+      "occurrences": 8,
+      "family": "auto_will_micron_mu"
     }
   ]
 }
