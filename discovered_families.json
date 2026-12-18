@@ -1,3 +1,28 @@
 {
-  "candidates": []
+  "candidates": [
+    {
+      "pattern": "will it rain",
+      "keyword": "will it rain",
+      "occurrences": 11,
+      "family": "auto_will_it_rain"
+    },
+    {
+      "pattern": "modus super series",
+      "keyword": "modus super series",
+      "occurrences": 11,
+      "family": "auto_modus_super_series"
+    },
+    {
+      "pattern": "will mrbeast's next",
+      "keyword": "will mrbeast's next",
+      "occurrences": 8,
+      "family": "auto_will_mrbeast_s_next"
+    },
+    {
+      "pattern": "w## mogi das cruzes",
+      "keyword": "w mogi das cruzes",
+      "occurrences": 8,
+      "family": "auto_w_mogi_das_cruzes"
+    }
+  ]
 }
