@@ -1,16 +1,10 @@
 {
   "candidates": [
     {
-      "pattern": "will it rain",
-      "keyword": "will it rain",
-      "occurrences": 11,
-      "family": "auto_will_it_rain"
-    },
-    {
-      "pattern": "will ##+ senators",
-      "keyword": "will + senators",
-      "occurrences": 9,
-      "family": "auto_will_senators"
+      "pattern": "ppa - women's singles",
+      "keyword": "ppa - women's singles",
+      "occurrences": 8,
+      "family": "auto_ppa_women_s_singles"
     }
   ]
 }
