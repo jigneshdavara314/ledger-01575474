@@ -3,20 +3,14 @@
     {
       "pattern": "will \"avengers",
       "keyword": "will \"avengers",
-      "occurrences": 23,
+      "occurrences": 13,
       "family": "auto_will_avengers"
     },
     {
       "pattern": "will \"dune",
       "keyword": "will \"dune",
-      "occurrences": 12,
+      "occurrences": 11,
       "family": "auto_will_dune"
-    },
-    {
-      "pattern": "modus super series",
-      "keyword": "modus super series",
-      "occurrences": 8,
-      "family": "auto_modus_super_series"
     }
   ]
 }
