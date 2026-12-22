@@ -1,16 +1,10 @@
 {
   "candidates": [
     {
-      "pattern": "will \"avengers",
-      "keyword": "will \"avengers",
-      "occurrences": 13,
-      "family": "auto_will_avengers"
-    },
-    {
-      "pattern": "will \"dune",
-      "keyword": "will \"dune",
-      "occurrences": 11,
-      "family": "auto_will_dune"
+      "pattern": "will \"the hunger games",
+      "keyword": "will \"the hunger games",
+      "occurrences": 9,
+      "family": "auto_will_the_hunger_games"
     }
   ]
 }
