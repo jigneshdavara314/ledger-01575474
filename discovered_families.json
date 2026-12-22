@@ -1,10 +1,10 @@
 {
   "candidates": [
     {
-      "pattern": "will diable play",
-      "keyword": "will diable play",
-      "occurrences": 35,
-      "family": "auto_will_diable_play"
+      "pattern": "will it rain",
+      "keyword": "will it rain",
+      "occurrences": 12,
+      "family": "auto_will_it_rain"
     }
   ]
 }
