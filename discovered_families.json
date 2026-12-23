@@ -1,10 +1,10 @@
 {
   "candidates": [
     {
-      "pattern": "will core pce",
-      "keyword": "will core pce",
-      "occurrences": 14,
-      "family": "auto_will_core_pce"
+      "pattern": "will it rain",
+      "keyword": "will it rain",
+      "occurrences": 12,
+      "family": "auto_will_it_rain"
     }
   ]
 }
