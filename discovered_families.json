@@ -1,16 +1,10 @@
 {
   "candidates": [
     {
-      "pattern": "will the next",
-      "keyword": "will the next",
-      "occurrences": 23,
-      "family": "auto_will_the_next"
-    },
-    {
-      "pattern": "will it rain",
-      "keyword": "will it rain",
-      "occurrences": 12,
-      "family": "auto_will_it_rain"
+      "pattern": "will trump's approval",
+      "keyword": "will trump's approval",
+      "occurrences": 8,
+      "family": "auto_will_trump_s_approval"
     }
   ]
 }
