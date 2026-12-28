@@ -1,10 +1,10 @@
 {
   "candidates": [
     {
-      "pattern": "will openrouter process",
-      "keyword": "will openrouter process",
-      "occurrences": 10,
-      "family": "auto_will_openrouter_process"
+      "pattern": "will it rain",
+      "keyword": "will it rain",
+      "occurrences": 12,
+      "family": "auto_will_it_rain"
     }
   ]
 }
