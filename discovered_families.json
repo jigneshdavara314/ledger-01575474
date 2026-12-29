@@ -1,16 +1,3 @@
 {
-  "candidates": [
-    {
-      "pattern": "will \"avengers",
-      "keyword": "will \"avengers",
-      "occurrences": 13,
-      "family": "auto_will_avengers"
-    },
-    {
-      "pattern": "will there be",
-      "keyword": "will there be",
-      "occurrences": 10,
-      "family": "auto_will_there_be"
-    }
-  ]
+  "candidates": []
 }
