@@ -1,3 +1,10 @@
 {
-  "candidates": []
+  "candidates": [
+    {
+      "pattern": "will the official",
+      "keyword": "will the official",
+      "occurrences": 8,
+      "family": "auto_will_the_official"
+    }
+  ]
 }
