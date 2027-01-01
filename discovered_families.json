@@ -1,136 +1,28 @@
 {
   "candidates": [
     {
-      "pattern": "will the u.s.",
-      "keyword": "will the u.s.",
+      "pattern": "will us dollar",
+      "keyword": "will us dollar",
+      "occurrences": 19,
+      "family": "auto_will_us_dollar"
+    },
+    {
+      "pattern": "will silver (xagusd)",
+      "keyword": "will silver (xagusd)",
       "occurrences": 16,
-      "family": "auto_will_the_u_s"
+      "family": "auto_will_silver_xagusd"
     },
     {
-      "pattern": "will minimax be",
-      "keyword": "will minimax be",
+      "pattern": "will the official",
+      "keyword": "will the official",
       "occurrences": 15,
-      "family": "auto_will_minimax_be"
+      "family": "auto_will_the_official"
     },
     {
-      "pattern": "will moonshot be",
-      "keyword": "will moonshot be",
+      "pattern": "will gold (xauusd)",
+      "keyword": "will gold (xauusd)",
       "occurrences": 15,
-      "family": "auto_will_moonshot_be"
-    },
-    {
-      "pattern": "will z.ai be",
-      "keyword": "will z.ai be",
-      "occurrences": 14,
-      "family": "auto_will_z_ai_be"
-    },
-    {
-      "pattern": "will deepseek be",
-      "keyword": "will deepseek be",
-      "occurrences": 14,
-      "family": "auto_will_deepseek_be"
-    },
-    {
-      "pattern": "will alibaba be",
-      "keyword": "will alibaba be",
-      "occurrences": 13,
-      "family": "auto_will_alibaba_be"
-    },
-    {
-      "pattern": "will anthropic be",
-      "keyword": "will anthropic be",
-      "occurrences": 13,
-      "family": "auto_will_anthropic_be"
-    },
-    {
-      "pattern": "will google be",
-      "keyword": "will google be",
-      "occurrences": 13,
-      "family": "auto_will_google_be"
-    },
-    {
-      "pattern": "will xiaomi be",
-      "keyword": "will xiaomi be",
-      "occurrences": 13,
-      "family": "auto_will_xiaomi_be"
-    },
-    {
-      "pattern": "will openai be",
-      "keyword": "will openai be",
-      "occurrences": 13,
-      "family": "auto_will_openai_be"
-    },
-    {
-      "pattern": "will meta be",
-      "keyword": "will meta be",
-      "occurrences": 13,
-      "family": "auto_will_meta_be"
-    },
-    {
-      "pattern": "will spacexai be",
-      "keyword": "will spacexai be",
-      "occurrences": 12,
-      "family": "auto_will_spacexai_be"
-    },
-    {
-      "pattern": "will tencent be",
-      "keyword": "will tencent be",
-      "occurrences": 12,
-      "family": "auto_will_tencent_be"
-    },
-    {
-      "pattern": "will bytedance be",
-      "keyword": "will bytedance be",
-      "occurrences": 12,
-      "family": "auto_will_bytedance_be"
-    },
-    {
-      "pattern": "will mistral be",
-      "keyword": "will mistral be",
-      "occurrences": 11,
-      "family": "auto_will_mistral_be"
-    },
-    {
-      "pattern": "will stepfun be",
-      "keyword": "will stepfun be",
-      "occurrences": 10,
-      "family": "auto_will_stepfun_be"
-    },
-    {
-      "pattern": "will amazon be",
-      "keyword": "will amazon be",
-      "occurrences": 10,
-      "family": "auto_will_amazon_be"
-    },
-    {
-      "pattern": "will baidu be",
-      "keyword": "will baidu be",
-      "occurrences": 10,
-      "family": "auto_will_baidu_be"
-    },
-    {
-      "pattern": "will meituan be",
-      "keyword": "will meituan be",
-      "occurrences": 10,
-      "family": "auto_will_meituan_be"
-    },
-    {
-      "pattern": "will nvidia be",
-      "keyword": "will nvidia be",
-      "occurrences": 9,
-      "family": "auto_will_nvidia_be"
-    },
-    {
-      "pattern": "will thinky be",
-      "keyword": "will thinky be",
-      "occurrences": 8,
-      "family": "auto_will_thinky_be"
-    },
-    {
-      "pattern": "will microsoft be",
-      "keyword": "will microsoft be",
-      "occurrences": 8,
-      "family": "auto_will_microsoft_be"
+      "family": "auto_will_gold_xauusd"
     }
   ]
 }
