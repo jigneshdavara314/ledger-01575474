@@ -1,28 +1,94 @@
 {
   "candidates": [
     {
-      "pattern": "will us dollar",
-      "keyword": "will us dollar",
-      "occurrences": 19,
-      "family": "auto_will_us_dollar"
+      "pattern": "will russia capture",
+      "keyword": "will russia capture",
+      "occurrences": 36,
+      "family": "auto_will_russia_capture"
     },
     {
-      "pattern": "will silver (xagusd)",
-      "keyword": "will silver (xagusd)",
+      "pattern": "will donald trump",
+      "keyword": "will donald trump",
+      "occurrences": 36,
+      "family": "auto_will_donald_trump"
+    },
+    {
+      "pattern": "will trump pardon",
+      "keyword": "will trump pardon",
+      "occurrences": 31,
+      "family": "auto_will_trump_pardon"
+    },
+    {
+      "pattern": "will trump meet",
+      "keyword": "will trump meet",
+      "occurrences": 23,
+      "family": "auto_will_trump_meet"
+    },
+    {
+      "pattern": "will the next",
+      "keyword": "will the next",
+      "occurrences": 22,
+      "family": "auto_will_the_next"
+    },
+    {
+      "pattern": "will the us",
+      "keyword": "will the us",
+      "occurrences": 21,
+      "family": "auto_will_the_us"
+    },
+    {
+      "pattern": "u.s. agrees to",
+      "keyword": "u.s. agrees to",
       "occurrences": 16,
-      "family": "auto_will_silver_xagusd"
+      "family": "auto_u_s_agrees_to"
     },
     {
-      "pattern": "will the official",
-      "keyword": "will the official",
+      "pattern": "will russia enter",
+      "keyword": "will russia enter",
       "occurrences": 15,
-      "family": "auto_will_the_official"
+      "family": "auto_will_russia_enter"
     },
     {
-      "pattern": "will gold (xauusd)",
-      "keyword": "will gold (xauusd)",
-      "occurrences": 15,
-      "family": "auto_will_gold_xauusd"
+      "pattern": "will zelenskyy and",
+      "keyword": "will zelenskyy and",
+      "occurrences": 14,
+      "family": "auto_will_zelenskyy_and"
+    },
+    {
+      "pattern": "will demon# play",
+      "keyword": "will demon play",
+      "occurrences": 12,
+      "family": "auto_will_demon_play"
+    },
+    {
+      "pattern": "will ukraine re-enter",
+      "keyword": "will ukraine re-enter",
+      "occurrences": 12,
+      "family": "auto_will_ukraine_re_enter"
+    },
+    {
+      "pattern": "will clavicular visit",
+      "keyword": "will clavicular visit",
+      "occurrences": 12,
+      "family": "auto_will_clavicular_visit"
+    },
+    {
+      "pattern": "will the openai",
+      "keyword": "will the openai",
+      "occurrences": 10,
+      "family": "auto_will_the_openai"
+    },
+    {
+      "pattern": "will sb energy's",
+      "keyword": "will sb energy's",
+      "occurrences": 8,
+      "family": "auto_will_sb_energy_s"
+    },
+    {
+      "pattern": "will openai announce",
+      "keyword": "will openai announce",
+      "occurrences": 8,
+      "family": "auto_will_openai_announce"
     }
   ]
 }
