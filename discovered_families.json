@@ -1,3 +1,22 @@
 {
-  "candidates": []
+  "candidates": [
+    {
+      "pattern": "will usd/jpy hit",
+      "keyword": "will usd/jpy hit",
+      "occurrences": 11,
+      "family": "auto_will_usd_jpy_hit"
+    },
+    {
+      "pattern": "will it rain",
+      "keyword": "will it rain",
+      "occurrences": 11,
+      "family": "auto_will_it_rain"
+    },
+    {
+      "pattern": "will usd/krw hit",
+      "keyword": "will usd/krw hit",
+      "occurrences": 9,
+      "family": "auto_will_usd_krw_hit"
+    }
+  ]
 }
